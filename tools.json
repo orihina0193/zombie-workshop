@@ -44,6 +44,11 @@
           "id": "tube-solver",
           "name": "TUBE SOLVER",
           "url": "https://tube-solver.pages.dev/"
+        },
+        {
+          "id": "sos-map",
+          "name": "SOS MAP",
+          "url": "https://sos-map.pages.dev/"
         }
       ]
     },
