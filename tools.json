@@ -52,14 +52,14 @@
       "name": "INTEL",
       "tools": [
         {
-          "id": "specialty",
-          "name": "SPECIALTY",
-          "url": "https://chess-layout.pages.dev/"
-        },
-        {
           "id": "hero-database",
           "name": "HERO DATABASE",
           "url": "https://database-anf.pages.dev/"
+        },
+        {
+          "id": "specialty",
+          "name": "SPECIALTY",
+          "url": "https://chess-layout.pages.dev/"
         }
       ]
     },
