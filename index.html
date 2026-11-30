@@ -189,17 +189,11 @@
   "use strict";
 
   /* ============ 設定 ============ */
-  const DEFAULT_CFG = { owner: "orihina0193", repo: "zombie-workshop", path: "tools.json", token: "" };
+  const DEFAULT_CFG = { owner: "", repo: "", path: "tools.json", token: "" };
   const LS_KEY = "zombie_workshop_admin_v1";
 
   // tools.json が読めないときの予備データ
-  const FALLBACK = { categories: [ { id: "main", name: "TOOLS", tools: [
-    { id: "wk-tactics-console", name: "WK TACTICS CONSOLE", url: "https://orihina0193.github.io/my-calculator-shortcut/" },
-    { id: "ruins-treasury", name: "RUINS TREASURY", url: "https://orihina0193.github.io/Ruins-Treasury/" },
-    { id: "depletion-calc-video", name: "DEPLETION CALC (VIDEO)", url: "https://orihina0193.github.io/depletion-calc/" },
-    { id: "rat-hunt-planner", name: "RAT HUNT PLANNER", url: "https://orihina0193.github.io/Rat-Summoning/" },
-    { id: "sos-map-cost", name: "SOS MAP COST", url: "https://orihina0193.github.io/FAKE-SOS-MAP/" }
-  ] } ] };
+  const FALLBACK = { categories: [ { id: "main", name: "TOOLS", tools: [] } ] };
 
   /* ============ 小道具 ============ */
   const $ = (s) => document.querySelector(s);
@@ -331,6 +325,7 @@
   async function ghLoad() {
     const c = cfgNow();
     if (!c.token) throw new Error("トークンが未設定です。");
+    if (!c.owner || !c.repo) throw new Error("オーナー名とリポジトリ名を入れて「設定を保存」を押してください。");
     const r = await fetch(apiUrl(c), { headers: apiHeaders(c), cache: "no-store" });
     if (r.status === 404) return { found: false };
     if (!r.ok) throw new Error("読み込み失敗 (" + r.status + ")" + (r.status === 401 ? "：トークンが違うか期限切れです。" : ""));
@@ -341,6 +336,7 @@
   async function ghSave() {
     const c = cfgNow();
     if (!c.token) throw new Error("トークンが未設定です。");
+    if (!c.owner || !c.repo) throw new Error("オーナー名とリポジトリ名を入れて「設定を保存」を押してください。");
     const head = await fetch(apiUrl(c), { headers: apiHeaders(c), cache: "no-store" });
     let sha;
     if (head.ok) sha = (await head.json()).sha;
