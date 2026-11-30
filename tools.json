@@ -77,6 +77,22 @@
           "url": "https://orihina0193.github.io/database/"
         }
       ]
+    },
+    {
+      "id": "cat-doomsday",
+      "name": "DOOMSDAY",
+      "tools": [
+        {
+          "id": "medic-calc",
+          "name": "MEDIC CALC",
+          "url": "https://orihina0193.github.io/medic-calc/"
+        },
+        {
+          "id": "to-do",
+          "name": "TO DO",
+          "url": "https://orihina0193.github.io/seito-tebiki/"
+        }
+      ]
     }
   ]
 }
