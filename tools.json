@@ -88,6 +88,22 @@
           "url": "https://seito-tebiki.pages.dev/"
         }
       ]
+    },
+    {
+      "id": "cat-goodies",
+      "name": "GOODIES",
+      "tools": [
+        {
+          "id": "text-lab",
+          "name": "TEXT LAB",
+          "url": "https://text-decor.pages.dev/"
+        },
+        {
+          "id": "world-clock",
+          "name": "WORLD CLOCK",
+          "url": "https://world-times-3ch.pages.dev/"
+        }
+      ]
     }
   ]
 }
