@@ -49,6 +49,11 @@
           "id": "sos-map",
           "name": "SOS MAP",
           "url": "https://sos-map.pages.dev/"
+        },
+        {
+          "id": "card-flip",
+          "name": "CARD FLIP",
+          "url": "https://card-flip-calc.pages.dev/"
         }
       ]
     },
