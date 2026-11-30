@@ -7,27 +7,22 @@
         {
           "id": "wk-tactics-console",
           "name": "WK TACTICS CONSOLE",
-          "url": "https://orihina0193.github.io/my-calculator-shortcut/"
+          "url": "https://wk-tactics.pages.dev/"
         },
         {
           "id": "scavenger",
           "name": "SCAVENGER",
-          "url": "https://orihina0193.github.io/scavenger-calc/"
+          "url": "https://scavenger-calc.pages.dev/"
         },
         {
           "id": "break-loose",
           "name": "BREAK LOOSE",
-          "url": "https://orihina0193.github.io/Break-Loose/"
+          "url": "https://break-loose.pages.dev/"
         },
         {
           "id": "achievement",
           "name": "ACHIEVEMENT",
-          "url": "https://orihina0193.github.io/achievement-calc/"
-        },
-        {
-          "id": "depletion-calc-video",
-          "name": "DEPLETION CALC (VIDEO)",
-          "url": "https://orihina0193.github.io/depletion-calc/"
+          "url": "https://achievement-calc.pages.dev/"
         }
       ]
     },
@@ -38,27 +33,17 @@
         {
           "id": "rat-hunt-planner",
           "name": "RAT HUNT PLANNER",
-          "url": "https://orihina0193.github.io/Rat-Summoning/"
+          "url": "https://rat-summoning.pages.dev/"
         },
         {
           "id": "ruins-treasury",
           "name": "RUINS TREASURY",
-          "url": "https://orihina0193.github.io/Ruins-Treasury/"
+          "url": "https://ruins-treasury.pages.dev/"
         },
         {
           "id": "tube-solver",
           "name": "TUBE SOLVER",
-          "url": "https://orihina0193.github.io/tube-solver/"
-        },
-        {
-          "id": "sos-map",
-          "name": "SOS MAP",
-          "url": "https://orihina0193.github.io/FAKE-SOS-MAP/"
-        },
-        {
-          "id": "card-flip",
-          "name": "CARD FLIP",
-          "url": "https://orihina0193.github.io/card-flip-calc/"
+          "url": "https://tube-solver.pages.dev/"
         }
       ]
     },
@@ -69,12 +54,12 @@
         {
           "id": "specialty",
           "name": "SPECIALTY",
-          "url": "https://orihina0193.github.io/Chess-Layout/"
+          "url": "https://chess-layout.pages.dev/"
         },
         {
           "id": "hero-database",
           "name": "HERO DATABASE",
-          "url": "https://orihina0193.github.io/database/"
+          "url": "https://database-anf.pages.dev/"
         }
       ]
     },
@@ -85,12 +70,12 @@
         {
           "id": "medic-calc",
           "name": "MEDIC CALC",
-          "url": "https://orihina0193.github.io/medic-calc/"
+          "url": "https://medic-calc.pages.dev/"
         },
         {
           "id": "to-do",
           "name": "TO DO",
-          "url": "https://orihina0193.github.io/seito-tebiki/"
+          "url": "https://seito-tebiki.pages.dev/"
         }
       ]
     }
